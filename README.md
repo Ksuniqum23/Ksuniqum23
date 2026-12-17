@@ -9,7 +9,7 @@ I take software products end to end — from scoping requirements and designing 
 ### Selected Live Projects
 
 * **[LimaOscarGolf](https://limaoscargolf.com/)** *(Product Owner & Tech Lead)* — Flight logbook platform in beta with **11 pilots** and **~500 organized flights** from three years of gliding school records. Built across the full stack: React/TypeScript UI with dual-role flight validation, **MapLibre GL JS** route maps synchronized with altitude and speed charts, a native **Kotlin + Room** Android GPS tracker, NestJS + PostgreSQL + Keycloak auth, EN/RU/SR localization, Docker Compose CI/CD, and **Grafana + Prometheus + Loki** monitoring with **16 alert rules**.
-* **[Avia Wiki](https://avia-wiki.ru/)** — Production aviation knowledge base running in **Docker** under **Git** with **557 unique articles** and continuously growing. Migrated 258 articles and 1,465 images from Tilda to **MediaWiki** via a Python script (with link and checksum verification), upgraded MediaWiki from 1.39 to 1.46.2, configured Semantic MediaWiki, and handle ongoing **SEO** (structured data, sitemaps, topic indexes). Hosted on a single self-managed **Linux VDS** alongside [avialevcovo.ru](https://avialevcovo.ru/) (WebP -49%, automated GitHub Actions deploy with health checks and rollback).
+* **[Avia Wiki](https://avia-wiki.ru/)** — Production MediaWiki 1.46 + Semantic MediaWiki knowledge base running in **Docker** under **Git** (GitHub Actions + GHCR) with **525+ indexed quality articles** and continuously growing. Migrated 258 articles and 1,465 images from Tilda via Python; diagnosed **830 upstream timeouts** from a 230+ IP scraper botnet and implemented **Nginx** `map` + `limit_req` edge protection (**3,823+ bot requests** blocked with 403 in ~0.08s without hitting PHP/DB); enabled **APCu** caching; shipped custom **PHP hooks & skin patches** (valid Schema.org JSON-LD, OpenGraph, 100% meta description coverage, sitemap cleaned 602 -> 525) and a Python SEO validator covered by **50 unit tests**. Hosted on a single self-managed **Linux VDS** alongside [avialevcovo.ru](https://avialevcovo.ru/) (WebP -49%, automated GitHub Actions deploy with health checks and rollback).
 
 Before moving into software development, I spent a decade in industrial automation and ran my own engineering company for 5 years. That background drives how I work: clear requirement gathering, solid architecture, and full ownership of the result.
 
@@ -17,8 +17,8 @@ Before moving into software development, I spent a decade in industrial automati
 
 * End-to-end MVP & web application development (React, Next.js, TypeScript, NestJS, PostgreSQL, Keycloak)
 * Interactive maps & data visualization (MapLibre GL JS, GeoJSON, synced charts, filterable tables & forms)
-* Content & archive migrations off Tilda / legacy CMS to **MediaWiki** (Python scripts, Semantic MediaWiki, Docker, SEO)
-* Linux VDS administration, Docker Compose, Nginx, GitHub Actions CI/CD & Grafana / Prometheus / Loki monitoring
+* Content & archive migrations off Tilda / legacy CMS to **MediaWiki** (Python scripts, Semantic MediaWiki, custom PHP hooks, Docker, technical SEO)
+* Linux VDS administration, **Nginx anti-bot protection**, Docker Compose, GitHub Actions + GHCR CI/CD & Grafana / Prometheus / Loki monitoring
 
 * 🌍 Based in Novi Sad, Serbia (CET) · Remote
 * ✉️ Contact: [ksuniqum.gl@gmail.com](mailto:ksuniqum.gl@gmail.com)
@@ -44,4 +44,4 @@ Before moving into software development, I spent a decade in industrial automati
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a>
 </p>
 
-**Also working with:** TanStack Query · PrimeReact · MapLibre GL JS · GeoJSON · Keycloak · MediaWiki / Semantic MediaWiki · Vitest · GitHub Actions · Nginx · Grafana · Prometheus · Loki
+**Also working with:** TanStack Query · PrimeReact · MapLibre GL JS · GeoJSON · Keycloak · PHP · APCu · MariaDB · MediaWiki / Semantic MediaWiki · Schema.org JSON-LD · Vitest · GitHub Actions · GHCR · Nginx · Grafana · Prometheus · Loki
